@@ -24,8 +24,8 @@ A hands-on learning repository where I practice the core concepts of building ap
 Requires Python 3.10 or later.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Imran-Khattak/AI-Engineering.git
+cd AI-Engineering
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
