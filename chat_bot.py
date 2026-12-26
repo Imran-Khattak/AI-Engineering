@@ -48,7 +48,7 @@ class ChatBot:
         messages=[
          {
           'role': 'system',
-          'content':'Summarize these messages consisely and keep the context for future messages. Do not include any personal information or sensitive data in the summary.'
+          'content':'Summarize these messages consisely and keep the context for future messages.'
          },*early_messages,
         ]
       
